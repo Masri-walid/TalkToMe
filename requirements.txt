@@ -1,0 +1,6 @@
+streamlit
+ollama
+gtts
+SpeechRecognition
+audio-recorder-streamlit
+
